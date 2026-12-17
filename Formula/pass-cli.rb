@@ -1,13 +1,13 @@
 class PassCli < Formula
   desc "Proton Pass CLI - Command-line interface for Proton Pass"
   homepage "https://proton.me/pass"
-  version "2.8.1"
+  version "2.8.2"
   license "GPL-3.0"
 
   on_macos do
     on_intel do
-      url "https://proton.me/download/pass-cli/2.8.1/pass-cli-macos-x86_64"
-      sha256 "c5961c822ea34aecc1d4a2443a3f905d4b7197a7196f4df00b75b24605b4b5ee"
+      url "https://proton.me/download/pass-cli/2.8.2/pass-cli-macos-x86_64"
+      sha256 "f269a7097bb7564f7b5fd00871a12a60791fba5af113d8e47c952531b544b5cc"
 
       def install
         bin.install "pass-cli-macos-x86_64" => "pass-cli"
@@ -15,8 +15,8 @@ class PassCli < Formula
     end
 
     on_arm do
-      url "https://proton.me/download/pass-cli/2.8.1/pass-cli-macos-aarch64"
-      sha256 "dd601161729ab9df322168da17da8e17d348a5cd8d4d681d938fe36a4dff938b"
+      url "https://proton.me/download/pass-cli/2.8.2/pass-cli-macos-aarch64"
+      sha256 "2b1d382eb991326ade5fe34ce636e3f039332f9f50b0f5c16263633f47bbcdc9"
 
       def install
         bin.install "pass-cli-macos-aarch64" => "pass-cli"
@@ -26,8 +26,8 @@ class PassCli < Formula
 
   on_linux do
     on_intel do
-      url "https://proton.me/download/pass-cli/2.8.1/pass-cli-linux-x86_64"
-      sha256 "d7589cee24326cb8cf839636e979afcfcbbe6518ac6c8d5d903ec613104b1bfe"
+      url "https://proton.me/download/pass-cli/2.8.2/pass-cli-linux-x86_64"
+      sha256 "c23dd5acb5acbc66a6a19741c2e3f36080e949c2e753e23ecf4ced95b8cbe555"
 
       def install
         bin.install "pass-cli-linux-x86_64" => "pass-cli"
@@ -35,8 +35,8 @@ class PassCli < Formula
     end
 
     on_arm do
-      url "https://proton.me/download/pass-cli/2.8.1/pass-cli-linux-aarch64"
-      sha256 "b60f6c9dc65fe4a2ce3fab3b0cddf1832d902e3422d554f55549df4e1fe88a56"
+      url "https://proton.me/download/pass-cli/2.8.2/pass-cli-linux-aarch64"
+      sha256 "ea1b91740b65e153b5bda44b1b30fab7a8a98af8be24c290cb2fcd688918e1b1"
 
       def install
         bin.install "pass-cli-linux-aarch64" => "pass-cli"
